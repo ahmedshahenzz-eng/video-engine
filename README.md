@@ -24,7 +24,7 @@ node core/render/still.mjs films/<new-dir> 2 10 20 30 --size 1080x1920 --out fil
 sh films/_kit/make.sh films/<new-dir> <output-name>
 ```
 
-Quality gates: −14 LUFS, voice ≥ 8 dB over music, 35–58 s (Shorts), contact-sheet check, answer verified in code.
+Quality gates: −14 LUFS, voice ≥ 8 dB over music, 35–58 s (Shorts), contact-sheet check, `python films/_kit/color_check.py <stills>` passes (grown-up colours, no kid look), answer verified in code.
 
 ## Layout
 
