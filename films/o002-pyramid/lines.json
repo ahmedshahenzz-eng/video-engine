@@ -1,0 +1,13 @@
+[
+ {"id":"p1","text":"You're a pharaoh, and robbers want your gold. Every trick they try, your builders answer.","voice":"am_adam"},
+ {"id":"p2","text":"They walk in the front door. So you hide the real passage, and plug it with giant granite blocks.","voice":"am_adam"},
+ {"id":"p3","text":"So they tunnel around the granite, through the softer stone.","voice":"am_adam"},
+ {"id":"p4","text":"So you build a maze. Dead ends, and fake shafts packed with stone, just to waste their time.","voice":"am_adam"},
+ {"id":"p5","text":"The real path is hidden in the ceiling, behind a twenty-ton sliding stone door.","asr":"The real path is hidden in the ceiling, behind a 20-ton sliding stone door.","voice":"am_adam"},
+ {"id":"p6","text":"And your coffin room is carved from one solid block, sealed with a slab of about forty-five tons.","asr":"And your coffin room is carved from one solid block, sealed with a slab of about 45 tons.","voice":"am_adam"},
+ {"id":"p7","text":"They still got in. Almost every pyramid was robbed.","voice":"am_adam"},
+ {"id":"p8","text":"So later pharaohs tried something new. No pyramid at all. Just hidden tombs, cut deep into a desert valley.","voice":"am_adam"},
+ {"id":"p9","text":"Robbers found nearly all of those too. Except one. In nineteen twenty-two, Tutankhamun's tomb was found with over five thousand objects inside.","asr":"Robbers found nearly all of those too. Except one. In 1922, Tutankhamun's tomb was found with over 5,000 objects inside.","voice":"am_adam"},
+ {"id":"p10","text":"Which trick would have stopped you? Tell me in the comments.","voice":"am_adam"},
+ {"id":"p11","text":"Follow for more.","voice":"am_adam"}
+]

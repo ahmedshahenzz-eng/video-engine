@@ -1,0 +1,12 @@
+[
+ {"id":"c1","text":"Your castle is under attack. Every trick they try, you have an answer.","voice":"am_adam"},
+ {"id":"c2","text":"They bring ladders. So you build your walls higher, with gaps at the top to shoot from.","voice":"am_adam"},
+ {"id":"c3","text":"They bring a battering ram. So you dig a moat, and pull up the drawbridge.","voice":"am_adam"},
+ {"id":"c4","text":"They fill the moat and smash the door. Behind it? An iron portcullis.","voice":"am_adam"},
+ {"id":"c5","text":"And above their heads, murder holes. Rocks and boiling water rain down.","voice":"am_adam"},
+ {"id":"c6","text":"They roll in a siege tower. So you build a second, taller wall inside the first. Now they're trapped in between.","voice":"am_adam"},
+ {"id":"c7","text":"So they dig a tunnel under your walls. You set a bowl of water on the floor. When it ripples, you know where they're digging, and you dig to meet them.","voice":"am_adam"},
+ {"id":"c8","text":"Real castles, like Beaumaris in Wales, stacked all of these at once.","voice":"am_adam"},
+ {"id":"c9","text":"Which defense would have stopped you? Tell me in the comments.","voice":"am_adam"},
+ {"id":"c10","text":"Follow for more.","voice":"am_adam"}
+]

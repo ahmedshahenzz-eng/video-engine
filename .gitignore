@@ -1,0 +1,7 @@
+*.mp4
+*.wav
+*.mp3
+films/*/voices/
+films/*/stills/
+films/*/out/
+__pycache__/

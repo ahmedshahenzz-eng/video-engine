@@ -1,0 +1,11 @@
+[
+ {"id":"g1","text":"Which square is darker? A, or B? Look closely.","voice":"bm_george"},
+ {"id":"g2","text":"Most people say A. It's not even close, right?","voice":"bm_george"},
+ {"id":"g3","text":"They're exactly the same color.","voice":"bm_george"},
+ {"id":"g4","text":"Watch. I'll join them with a strip of that same gray.","voice":"bm_george"},
+ {"id":"g5","text":"Now let's hide everything else.","voice":"bm_george"},
+ {"id":"g6","text":"Same gray. Your brain saw a shadow over B, so it quietly brightened it for you.","voice":"bm_george"},
+ {"id":"g7","text":"This is the checker shadow illusion, published by Edward Adelson at M.I.T. in nineteen ninety-five.","asr":"This is the checker shadow illusion, published by Edward Adelson at MIT in 1995.","voice":"bm_george"},
+ {"id":"g8","text":"Your eyes don't measure light. They guess what the world is made of.","voice":"bm_george"},
+ {"id":"g9","text":"Did A look darker to you? Be honest in the comments.","voice":"bm_george"}
+]

@@ -1,0 +1,11 @@
+[
+ {"id":"m1","text":"You've got five seconds. Memorize all eight objects.","voice":"am_adam"},
+ {"id":"m2","text":"Shuffled. One of them is gone. Which one?","voice":"am_adam"},
+ {"id":"m3","text":"It was the key!","voice":"am_adam"},
+ {"id":"m4","text":"Round two. Nine objects. Four seconds.","voice":"am_adam"},
+ {"id":"m5","text":"Which one vanished this time?","voice":"am_adam"},
+ {"id":"m6","text":"The bell!","voice":"am_adam"},
+ {"id":"m7","text":"Why is this so hard? Your working memory can only juggle about three to five things at once.","voice":"am_adam"},
+ {"id":"m8","text":"The old rule said seven, but psychologist Nelson Cowan showed the real limit is closer to four.","voice":"am_adam"},
+ {"id":"m9","text":"So, did you catch both? Comment your score out of two.","voice":"am_adam"}
+]

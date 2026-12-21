@@ -1,0 +1,9 @@
+[
+ {"id":"s1","text":"Say the color out loud. Not the word. Just the color. Ready?","voice":"af_bella"},
+ {"id":"s2","text":"Round one. Easy.","voice":"af_bella"},
+ {"id":"s3","text":"Round two. Still easy.","voice":"af_bella"},
+ {"id":"s4","text":"Final round. Go!","voice":"af_bella"},
+ {"id":"s5","text":"Did your mouth try to say the word? That's the Stroop effect, first published by John Ridley Stroop in nineteen thirty-five.","asr":"Did your mouth try to say the word? That's the Stroop effect, first published by John Ridley Stroop in 1935.","voice":"af_bella"},
+ {"id":"s6","text":"Reading is so automatic, your brain does it whether you want it or not. Naming the color means fighting that reflex.","voice":"af_bella"},
+ {"id":"s7","text":"Made it through without slipping? Comment, made it. Slipped? Comment, glitched.","voice":"af_bella"}
+]

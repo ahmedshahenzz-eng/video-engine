@@ -1,0 +1,12 @@
+[
+ {"id":"n1","text":"A quarter of this country lies below sea level. The sea wants it back. Here's how they keep winning.","voice":"am_adam"},
+ {"id":"n2","text":"The tide pushes in. So they build dikes, long walls of earth and clay.","voice":"am_adam"},
+ {"id":"n3","text":"Rain floods the low land behind them. So they pump it out with windmills. Nineteen still stand at Kinderdijk.","voice":"am_adam"},
+ {"id":"n4","text":"They want a whole lake gone. Wind is too slow. So in eighteen forty-nine, they bring steam, and drain it in three years.","asr":"They want a whole lake gone. Wind is too slow. So in 1849, they bring steam, and drain it in three years.","voice":"am_adam"},
+ {"id":"n5","text":"Then, in nineteen fifty-three, a storm breaks the dikes. More than eighteen hundred people die.","asr":"Then, in 1953, a storm breaks the dikes. More than 1,800 people die.","voice":"am_adam"},
+ {"id":"n6","text":"So they wall off the sea itself, with dams and giant barriers.","voice":"am_adam"},
+ {"id":"n7","text":"But Rotterdam's port must stay open. So the last gate hides on the shore. When the sea rises three meters, a computer closes it. No human needed.","asr":"But Rotterdam's port must stay open. So the last gate hides on the shore. When the sea rises 3 meters, a computer closes it. No human needed.","voice":"am_adam"},
+ {"id":"n8","text":"Two steel doors, each two hundred and ten meters wide, swing out, fill with water, and sink.","asr":"Two steel doors, each 210 meters wide, swing out, fill with water, and sink.","voice":"am_adam"},
+ {"id":"n9","text":"The sea is rising again. What would you build next?","voice":"am_adam"},
+ {"id":"n10","text":"Follow for more.","voice":"am_adam"}
+]
