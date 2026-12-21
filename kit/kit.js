@@ -40,3 +40,36 @@ export function expose({ render, DUR, EV, SUBS, box = [80, 1660, 1000, 1780] }) 
   window.TEXTS = t => { const S = subAt(SUBS, t); return S ? [{ id: 'sub' + S.t0, text: S.text, x0: box[0], y0: box[1], x1: box[2], y1: box[3], pass: true }] : []; };
   render(parseFloat(new URLSearchParams(location.search).get('t') ?? '3')); window.READY = true;
 }
+
+// Subscribe call-to-action: a dark pill button with the channel's single accent, a tap, then "SUBSCRIBED ✓" with a bell.
+// Show it ONCE per Short, right after the reveal/payoff (never in the first 3 s), for ~2.2 s. Long videos: at ~30% and in the outro.
+// Keep it inside the safe area: centre x, y between 520 and 1250 (YouTube's own buttons cover the bottom ~420 px and the right edge).
+// Add a 'pop' (button in) and a soft 'tick' (tap) to EV at t0 and t0 + 0.75 in the film's events.
+export function subscribeCTA(g, t, t0, o = {}) {
+  const dur = o.dur ?? 2.2, k = (t - t0) / dur;
+  if (k < 0 || k > 1) return;
+  const x = o.x ?? W / 2, y = o.y ?? 1080, font = o.font ?? 'Lilita One', accent = o.accent ?? '#e23b2e';
+  const inn = eo(seg(t, t0, t0 + .25)), out = 1 - seg(t, t0 + dur - .25, t0 + dur);
+  const tap = t0 + .75, pressed = t >= tap, press = Math.sin(Math.PI * seg(t, tap - .08, tap + .14));
+  const s = (0.6 + 0.4 * back(clamp(inn))) * (1 - .06 * press), a = clamp(inn) * out;
+  const label = pressed ? 'SUBSCRIBED' : 'SUBSCRIBE', bw = pressed ? 560 : 520, bh = 120;
+  g.save(); g.globalAlpha = a; g.translate(x, y); g.scale(s, s);
+  g.shadowColor = 'rgba(0,0,0,.45)'; g.shadowBlur = 30; g.shadowOffsetY = 10;
+  rr(g, -bw / 2, -bh / 2, bw, bh, bh / 2); g.fillStyle = pressed ? '#2b2f36' : accent; g.fill();
+  g.shadowColor = 'transparent'; g.lineWidth = 4; g.strokeStyle = 'rgba(255,255,255,.18)'; g.stroke();
+  text(g, label + (pressed ? ' ✓' : ''), 18, 4, 58, '#f4f1ea', font);
+  // bell
+  const bx = -bw / 2 + 62, ring = pressed ? Math.sin((t - tap) * 28) * .35 * (1 - seg(t, tap, tap + .6)) : 0;
+  g.save(); g.translate(bx, -4); g.rotate(ring); g.fillStyle = '#f4f1ea';
+  g.beginPath(); g.moveTo(-22, 18); g.quadraticCurveTo(-20, -26, 0, -28); g.quadraticCurveTo(20, -26, 22, 18); g.closePath(); g.fill();
+  g.beginPath(); g.arc(0, 24, 7, 0, Math.PI * 2); g.fill(); g.restore();
+  // pointer that taps it
+  const hx = 150, hy = 70 + 60 * (1 - eo(seg(t, t0 + .2, tap))) - 14 * press;
+  if (t < tap + .6) {
+    g.globalAlpha = a * (1 - seg(t, tap + .3, tap + .6));
+    g.beginPath(); g.arc(hx, hy, 26, 0, Math.PI * 2); g.fillStyle = 'rgba(244,241,234,.92)'; g.fill();
+    g.beginPath(); g.arc(hx, hy, 34 + 40 * seg(t, tap, tap + .4), 0, Math.PI * 2); g.lineWidth = 5;
+    g.strokeStyle = `rgba(244,241,234,${.6 * (1 - seg(t, tap, tap + .4)) * (pressed ? 1 : 0)})`; g.stroke();
+  }
+  g.restore();
+}
