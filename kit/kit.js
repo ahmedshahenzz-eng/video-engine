@@ -52,12 +52,14 @@ export function subscribeCTA(g, t, t0, o = {}) {
   const inn = eo(seg(t, t0, t0 + .25)), out = 1 - seg(t, t0 + dur - .25, t0 + dur);
   const tap = t0 + .75, pressed = t >= tap, press = Math.sin(Math.PI * seg(t, tap - .08, tap + .14));
   const s = (0.6 + 0.4 * back(clamp(inn))) * (1 - .06 * press), a = clamp(inn) * out;
-  const label = pressed ? 'SUBSCRIBED' : 'SUBSCRIBE', bw = pressed ? 560 : 520, bh = 120;
+  const label = (pressed ? 'SUBSCRIBED ✓' : 'SUBSCRIBE'), bh = 120, fs = o.size ?? 54;
+  g.save(); g.font = `400 ${fs}px "${font}"`; const tw = g.measureText(label).width; g.restore();
+  const bw = tw + 190;
   g.save(); g.globalAlpha = a; g.translate(x, y); g.scale(s, s);
   g.shadowColor = 'rgba(0,0,0,.45)'; g.shadowBlur = 30; g.shadowOffsetY = 10;
   rr(g, -bw / 2, -bh / 2, bw, bh, bh / 2); g.fillStyle = pressed ? '#2b2f36' : accent; g.fill();
   g.shadowColor = 'transparent'; g.lineWidth = 4; g.strokeStyle = 'rgba(255,255,255,.18)'; g.stroke();
-  text(g, label + (pressed ? ' ✓' : ''), 18, 4, 58, '#f4f1ea', font);
+  text(g, label, 40, 4, fs, '#f4f1ea', font);
   // bell
   const bx = -bw / 2 + 62, ring = pressed ? Math.sin((t - tap) * 28) * .35 * (1 - seg(t, tap, tap + .6)) : 0;
   g.save(); g.translate(bx, -4); g.rotate(ring); g.fillStyle = '#f4f1ea';

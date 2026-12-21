@@ -1,0 +1,10 @@
+[
+ {"id":"n1","text":"How many people must be in a room for a fifty-fifty chance that two share a birthday?","asr":"How many people must be in a room for a 50-50 chance that two share a birthday?","voice":"bm_george"},
+ {"id":"n2","text":"Twenty-three, one hundred and eighty-three, or three hundred and sixty-five? Pick one.","asr":"23, 183, or 365? Pick one.","voice":"bm_george"},
+ {"id":"n3","text":"It's twenty-three. Only twenty-three people.","asr":"It's 23. Only 23 people.","voice":"bm_george"},
+ {"id":"n4","text":"Your gut only compares you with everyone else. Twenty-two chances. Tiny.","asr":"Your gut only compares you with everyone else. 22 chances. Tiny.","voice":"bm_george"},
+ {"id":"n5","text":"But any two people can match. Twenty-three people make two hundred and fifty-three pairs.","asr":"But any two people can match. 23 people make 253 pairs.","voice":"bm_george"},
+ {"id":"n6","text":"That gives a fifty point seven percent chance. With seventy people, it's ninety-nine point nine.","asr":"That gives a 50.7% chance. With 70 people, it's 99.9.","voice":"bm_george"},
+ {"id":"n7","text":"Subscribe for Numbers Lie number two.","asr":"Subscribe for Numbers Lie #2.","voice":"bm_george"},
+ {"id":"n8","text":"Which number did you pick?","voice":"bm_george"}
+]

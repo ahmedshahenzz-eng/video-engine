@@ -1,0 +1,11 @@
+[
+ {"id":"b1","text":"A bat and a ball cost one dollar and ten cents.","asr":"A bat and a ball cost $1.10.","voice":"bf_emma"},
+ {"id":"b2","text":"The bat costs one dollar more than the ball.","asr":"The bat costs $1 more than the ball.","voice":"bf_emma"},
+ {"id":"b3","text":"How much is the ball? Type your answer now.","voice":"bf_emma"},
+ {"id":"b4","text":"Ten cents? That's what most people say. Let's check it.","asr":"10 cents? That's what most people say. Let's check it.","voice":"bf_emma"},
+ {"id":"b5","text":"A ten cent ball makes the bat one dollar ten. Together, a dollar twenty. Too much.","asr":"A 10 cent ball makes the bat $1.10. Together, $1.20. Too much.","voice":"bf_emma"},
+ {"id":"b6","text":"The ball costs five cents. The bat, one dollar five. Total, one dollar ten.","asr":"The ball costs 5 cents. The bat, $1.05. Total, $1.10.","voice":"bf_emma"},
+ {"id":"b7","text":"Shane Frederick made this puzzle famous in 2005. Your fast brain grabs ten cents before your slow brain checks it.","asr":"Shane Frederick made this puzzle famous in 2005. Your fast brain grabs 10 cents before your slow brain checks it.","voice":"bf_emma"},
+ {"id":"b8","text":"Subscribe for Brain Test number two.","asr":"Subscribe for Brain Test #2.","voice":"bf_emma"},
+ {"id":"b9","text":"So, what did you type first?","voice":"bf_emma"}
+]
