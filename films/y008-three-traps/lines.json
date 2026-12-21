@@ -1,0 +1,11 @@
+[
+ {"id":"c0","text":"Three trick questions. Three seconds each. Keep your score.","voice":"am_eric"},
+ {"id":"c1","text":"Round one. A bat and a ball cost one dollar ten. The bat costs one dollar more. How much is the ball?","asr":"Round 1. A bat and a ball cost $1.10. The bat costs $1 more. How much is the ball?","voice":"am_eric"},
+ {"id":"a1","text":"Five cents! Not ten.","asr":"5 cents! Not 10.","voice":"am_eric"},
+ {"id":"c2","text":"Round two. Five machines make five widgets in five minutes. How long for a hundred machines to make a hundred?","asr":"Round 2. 5 machines make 5 widgets in 5 minutes. How long for 100 machines to make 100?","voice":"am_eric"},
+ {"id":"a2","text":"Five minutes! Not a hundred.","asr":"5 minutes! Not 100.","voice":"am_eric"},
+ {"id":"c3","text":"Final round. A lily pad patch doubles every day. It covers the lake on day forty-eight. When was it half covered?","asr":"Final round. A lily pad patch doubles every day. It covers the lake on day 48. When was it half covered?","voice":"am_eric"},
+ {"id":"a3","text":"Day forty-seven! Not twenty-four.","asr":"Day 47! Not 24.","voice":"am_eric"},
+ {"id":"c4","text":"Across three thousand people, the average score was just one point two out of three.","asr":"Across 3,000 people, the average score was just 1.2 out of 3.","voice":"am_eric"},
+ {"id":"c5","text":"Subscribe for Brain Test number two. What did you score?","asr":"Subscribe for Brain Test #2. What did you score?","voice":"am_eric"}
+]
